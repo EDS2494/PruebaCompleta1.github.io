@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="icon" type="image/png" href="imagen/L3.webp">
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <div class="login-container">
+        <img src="imagen/LogLogin.webp" alt="Logo" class="logo">
+        <h2>Iniciar Sesión</h2>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="username">Usuario:</label>
+                <input type="text" id="username" name="username" placeholder="Ingresa tu usuario" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Contraseña:</label>
+                <div class="password-wrapper">
+                    <input type="password" id="password" name="password" placeholder="Ingresa tu contraseña" required>
+                    <span class="toggle-password">
+                        <img id="eyeIcon" src="imagen/ojoAbierto.webp" width="20">
+                    </span>
+                </div>
+            </div>
+            <button type="submit">Ingresar</button>
+        </form>
+        <div id="mensaje"></div>
+    </div>
+    <script src="scripts/script.js"></script>
+</body>
+</html>
